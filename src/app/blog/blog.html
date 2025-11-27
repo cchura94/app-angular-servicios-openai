@@ -1,0 +1,14 @@
+<h1>Blog</h1>
+
+@for (item of publicaciones(); track $index) {
+    <div class="max-w-sm m-2 border bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        @if(item.cover_image){
+            <img [src]="item.cover_image" alt="" class="w-full">
+        }  
+        <div class="p-4">
+            <h2 class="text-xl font-bold mb-2">{{ item.title }}</h2>
+            <p class="text-gray-600 mt-1">{{ item.description }}</p>
+        </div>
+    </div>
+}
+
